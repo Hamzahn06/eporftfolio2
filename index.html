@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hamman Hamza - Portfolio</title>
+    <title>Hamza Hamman | Machine Learning & MLOps</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         /* Variables et styles de base */
@@ -876,21 +876,41 @@
                 display: none;
             }
         }
-    </style>
+    .hero{min-height:fit-content}
+#projects .courses-grid{grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr))}
+#projects .course-card{display:flex;align-items:center;flex-direction:column}
+#projects .course-card p{line-height:1.6}
+#projects .phase{color:var(--primary-color);font-weight:600;font-size:.94rem;margin-bottom:12px}
+#projects .course-icon{margin-bottom:5px}
+#projects .tech{margin-top:auto;color:var(--secondary-color);font-weight:600;font-size:.92rem}
+.dossier a,article a,.skill-category a{color:var(--primary-color);text-decoration:underline;text-underline-offset:4px}
+@media(max-height:750px),(max-width:640px){.hero{height:auto;min-height:100vh;padding:120px 0 60px}}
+section[id]{scroll-margin-top:78px}
+article h3{margin-bottom:12px}
+article p{line-height:1.75;margin-bottom:12px}
+#mobility article{max-width:810px;margin:auto}
+.dossier{display:flex;flex-wrap:wrap;gap:14px 22px}
+.language-selector.open .language-options{display:block}
+.menu-toggle{background:none;border:none}
+.nav-links li{margin-left:16px}
+.nav-links a{font-size:.94rem}
+@media(max-width:1100px){.menu-toggle{display:block}.nav-links{position:fixed;inset:70px 0 auto;max-height:calc(100dvh - 70px);overflow:auto;flex-direction:column;background:white;padding:15px 0;display:none}.nav-links.active{display:flex;transform:none}.nav-links li{margin:7px}.language-options{position:static}.hero-btns,.cv-btns{flex-wrap:wrap}}
+@media(max-width:640px){.hero{padding:105px 0 55px}.hero-btns,.cv-btns{display:grid;gap:12px}.hero .btn{margin:0;text-align:center}.timeline-text{min-width:0}.timeline-logo{display:none}.container{overflow-wrap:anywhere}}
+</style>
 </head>
 <body>
     <!-- Header -->
     <header>
         <div class="container">
             <nav>
-                <div class="logo">HAMMAN <span>HAMZA</span></div>
+                <div class="logo">Hamza <span>HAMMAN</span></div>
                 <ul class="nav-links">
-                    <li><a href="#presentation" data-key="nav.presentation">Presentation</a></li>
+                    <li><a href="#presentation" data-key="nav.presentation">Profil</a></li>
                     <li><a href="#skills" data-key="nav.skills">Skills</a></li>
-                    <li><a href="#courses" data-key="nav.courses">Academic Courses</a></li>
-                    <li><a href="#education" data-key="nav.education">Education</a></li>
-                    <li><a href="#engagement" data-key="nav.engagement">Civilian Engagement</a></li>
-                    <li><a href="#career-project" data-key="nav.career">Career Project</a></li>
+                    <li><a href="#projects"><span data-key="proj">Projets</span></a></li><li><a href="#mobility"><span data-key="mobNav">Mobilité</span></a></li>
+                    <li><a href="#education" data-key="nav.education">Parcours</a></li>
+                    <li><a href="#engagement" data-key="nav.engagement">Engagement</a></li>
+                    <li><a href="#career-project" data-key="nav.career">PPP</a></li>
                     <li><a href="#contact" data-key="nav.contact">Contact</a></li>
                     <li>
                         <div class="language-selector">
@@ -911,9 +931,7 @@
                         </div>
                     </li>
                 </ul>
-                <div class="menu-toggle">
-                    <i class="fas fa-bars"></i>
-                </div>
+                <button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
             </nav>
         </div>
     </header>
@@ -922,17 +940,17 @@
     <section class="hero">
         <div class="container">
             <div class="hero-content">
-                <h1 data-key="hero.title">Future Computer Engineer</h1>
-                <p data-key="hero.subtitle">Passionate about technology and innovation, I'm pursuing my studies in computer science to become a skilled software engineer.</p>
+                <h1 data-key="hero.title">Futur Machine Learning Engineer</h1>
+                <p data-key="hero.subtitle">En M1 HPC & Big Data à l’ENSEEIHT, je veux apprendre à concevoir des modèles fiables et à les suivre en production. Je cherche un stage de 3 à 4 mois à Toulouse pour l’été 2027.</p>
                 <div class="hero-btns">
-                    <a href="#skills" class="btn" data-key="hero.skillsBtn">View My Skills</a>
-                    <a href="#contact" class="btn btn-outline" data-key="hero.contactBtn">Contact Me</a>
+                    <a href="#projects" class="btn" data-key="hero.skillsBtn">Mes projets</a>
+                    <a href="#career-project" class="btn btn-outline" data-key="hero.contactBtn">Mon dossier PPP</a>
                 </div>
                 <div class="cv-btns">
-                    <a href="07 53 20 21 63 (1).pdf" class="btn btn-cv" download="CV_Hamman_Hamza_EN.pdf">
+                    <a href="CV_Hamman_Hamza_EN.pdf" class="btn btn-cv" download="CV_Hamman_Hamza_EN.pdf">
                         <i class="fas fa-download"></i> Download CV (English)
                     </a>
-                    <a href="07 53 20 21 63.pdf" class="btn btn-cv" download="CV_Hamman_Hamza_FR.pdf">
+                    <a href="CV_Hamman_Hamza_FR.pdf" class="btn btn-cv" download="CV_Hamman_Hamza_FR.pdf">
                         <i class="fas fa-download"></i> Télécharger CV (Français)
                     </a>
                 </div>
@@ -946,9 +964,9 @@
             <div class="presentation-content">
                 <div class="presentation-text">
                     <h2 data-key="presentation.title">About Me</h2>
-                    <p data-key="presentation.p1">My name is Hamman Hamza, a computer engineering student at ENSEEIHT in Toulouse, specializing in digital systems and software development. I've always been deeply passionate about mathematics, physics, and computer science—fields that fuel both my curiosity and my drive for precision.</p>
-                    <p data-key="presentation.p2">After completing a rigorous preparatory program in mathematics and earning an international baccalaureate with highest honors in mathematical sciences, I chose to pursue engineering to bridge theory and application. I'm fluent in multiple programming languages including Python, HTML, CSS, and JavaScript, and I work confidently in Linux environments using tools like Git and VPN.</p>
-                    <p data-key="presentation.p3">Beyond academics, I'm committed to open-source collaboration and the integration of international students, believing that diversity and shared knowledge are key to innovation. My goal is to become a skilled software engineer who combines technical excellence with civic engagement and global perspective.</p>
+                    <p data-key="presentation.p1">Après deux années de prépa MP à Meknès, j’ai rejoint l’ENSEEIHT en 2025 avec une bourse marocaine de mérite et d’excellence. J’aime utiliser les statistiques pour comprendre les erreurs d’un modèle.</p>
+                    <p data-key="presentation.p2">J’ai commencé par mesurer les ressources d’un système Linux, puis j’ai construit un pipeline de données distribué. Je veux maintenant comprendre comment évaluer une prédiction dans les conditions réelles de son utilisation.</p>
+                    <p data-key="presentation.p3">Depuis mai 2025, je donne des cours de mathématiques et de sciences chez Complétude. Trouver le bon exemple pour un élève m’aide à expliquer mes choix techniques.</p>
                     <div class="presentation-buttons">
                         <a href="#contact" class="btn" data-key="presentation.contactBtn">Get In Touch</a>
                     </div>
@@ -961,6 +979,53 @@
     </section>
 
     <!-- Skills Section -->
+    <section id="projects">
+        <div class="container">
+            <h2><span data-key="pt">Projets techniques</span></h2>
+            <div class="courses-grid">
+                <article class="course-card">
+                    <div class="course-icon"><i class="fas fa-desktop" aria-hidden="true"></i></div>
+                    <h3>Linux System Monitor</h3>
+                    <div class="phase"><span data-key="phase1">Réalisé</span></div>
+                    <p><span data-key="projectBody1">J’ai développé et testé un outil en ligne de commande qui lit /proc pour suivre le processeur, la mémoire, les disques, le réseau et les processus.</span></p>
+                    <div class="tech">Python, Linux, Git</div>
+                    <a href="https://github.com/Katamodassh/linux-system-monitor"><span data-key="repo">Code sur GitHub</span></a>
+                </article>
+                <article class="course-card">
+                    <div class="course-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
+                    <h3>Distributed Data Pipeline</h3>
+                    <div class="phase"><span data-key="phase2">Réalisé</span></div>
+                    <p><span data-key="projectBody2">J’ai relié la collecte d’événements avec Kafka à leur traitement sous PySpark. Une API donne accès aux résultats en local.</span></p>
+                    <div class="tech">PySpark, PostgreSQL, FastAPI, Docker</div>
+
+                </article>
+                <article class="course-card">
+                    <div class="course-icon"><i class="fas fa-plane" aria-hidden="true"></i></div>
+                    <h3>Flight Delay Prediction</h3>
+                    <div class="phase"><span data-key="phase3">Prochain projet</span></div>
+                    <p><span data-key="projectBody3">Avant le départ, prévoir un retard à l’arrivée d’au moins 15 minutes. Je comparerai deux modèles sur les mêmes mois et vérifierai que chaque variable est disponible à temps.</span></p>
+                    <div class="tech">BTS, scikit-learn, XGBoost, MLflow</div>
+
+                </article>
+                <article class="course-card">
+                    <div class="course-icon"><i class="fas fa-cogs" aria-hidden="true"></i></div>
+                    <h3>Aircraft Engine Predictive Maintenance</h3>
+                    <div class="phase"><span data-key="phase4">Prévu</span></div>
+                    <p><span data-key="projectBody4">J’estimerai la durée de vie restante de moteurs simulés. Je testerai le modèle sur des moteurs distincts et vérifierai que son API renvoie la même estimation.</span></p>
+                    <div class="tech">NASA C-MAPSS, SHAP, FastAPI</div>
+
+                </article>
+                <article class="course-card">
+                    <div class="course-icon"><i class="fas fa-bolt" aria-hidden="true"></i></div>
+                    <h3>Energy Demand Forecasting & MLOps</h3>
+                    <div class="phase"><span data-key="phase5">Prévu</span></div>
+                    <p><span data-key="projectBody5">Je comparerai une prévision à 24 h à une référence saisonnière. Je simulerai ensuite une dégradation et un retour à la version précédente du modèle.</span></p>
+                    <div class="tech">RTE éCO2mix, Airflow, MLflow</div>
+
+                </article>
+            </div>
+        </div>
+    </section>
     <section id="skills" class="skills">
         <div class="container">
             <h2 data-key="skills.title">My Skills</h2>
@@ -968,62 +1033,7 @@
                 <!-- Technical Skills -->
                 <div class="skill-category">
                     <h3><i class="fas fa-code"></i> <span data-key="skills.technical">Technical Skills</span></h3>
-                    <ul class="skill-list">
-                        <li>
-                            <span class="skill-name">
-                                <span class="skill-icon"><i class="fab fa-html5"></i></span>
-                                HTML
-                            </span>
-                            <div class="skill-level">
-                                <div class="skill-progress" style="width: 90%"></div>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="skill-name">
-                                <span class="skill-icon"><i class="fab fa-css3-alt"></i></span>
-                                CSS
-                            </span>
-                            <div class="skill-level">
-                                <div class="skill-progress" style="width: 85%"></div>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="skill-name">
-                                <span class="skill-icon"><i class="fab fa-js-square"></i></span>
-                                JavaScript
-                            </span>
-                            <div class="skill-level">
-                                <div class="skill-progress" style="width: 80%"></div>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="skill-name">
-                                <span class="skill-icon"><i class="fab fa-python"></i></span>
-                                Python
-                            </span>
-                            <div class="skill-level">
-                                <div class="skill-progress" style="width: 85%"></div>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="skill-name">
-                                <span class="skill-icon"><i class="fas fa-code"></i></span>
-                                Ada
-                            </span>
-                            <div class="skill-level">
-                                <div class="skill-progress" style="width: 70%"></div>
-                            </div>
-                        </li>
-                        <li>
-                            <span class="skill-name">
-                                <span class="skill-icon"><i class="fas fa-database"></i></span>
-                                SQL
-                            </span>
-                            <div class="skill-level">
-                                <div class="skill-progress" style="width: 75%"></div>
-                            </div>
-                        </li>
-                    </ul>
+                    <ul class="skill-list"><li>Python, SQL, C, Java, OCaml, Ada</li><li>Linux, Git, Docker Compose</li><li>Kafka, PostgreSQL, PySpark, FastAPI</li></ul><a href="#courses"><span data-key="study">Voir les cours</span></a>
                 </div>
 
                 <!-- Languages -->
@@ -1035,27 +1045,21 @@
                                 <span class="skill-icon"><i class="fas fa-globe-africa"></i></span>
                                 <span data-key="skills.arabic">Arabic</span>
                             </span>
-                            <div class="skill-level">
-                                <div class="skill-progress" style="width: 100%"></div>
-                            </div>
+        
                         </li>
                         <li>
                             <span class="skill-name">
                                 <span class="skill-icon"><i class="fas fa-globe-europe"></i></span>
                                 <span data-key="skills.french">French</span>
                             </span>
-                            <div class="skill-level">
-                                <div class="skill-progress" style="width: 95%"></div>
-                            </div>
+        
                         </li>
                         <li>
                             <span class="skill-name">
                                 <span class="skill-icon"><i class="fas fa-globe-americas"></i></span>
                                 <span data-key="skills.english">English</span>
                             </span>
-                            <div class="skill-level">
-                                <div class="skill-progress" style="width: 90%"></div>
-                            </div>
+        
                         </li>
                     </ul>
                 </div>
@@ -1124,10 +1128,10 @@
                     <div class="timeline-content">
                         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbKWAjyuLnjgUFl-JUhqGaZnB7Z5y2teId4w&s" alt="ENSEEIHT Logo" class="timeline-logo">
                         <div class="timeline-text">
-                            <div class="timeline-date">2023 - <span data-key="education.present">Present</span></div>
-                            <h3 data-key="education.study1.title">Computer Engineering</h3>
+                            <div class="timeline-date">2025 - <span data-key="education.present">Present</span></div>
+                            <h3 data-key="education.study1.title">Sciences du numérique, HPC & Big Data</h3>
                             <p>INP-ENSEEIHT, Toulouse, France</p>
-                            <p data-key="education.study1.description">Department of Digital Sciences - Training to become a computer engineer with focus on software development, algorithms, and computer systems.</p>
+                            <p data-key="education.study1.description">Diplôme d’ingénieur prévu en 2028. Stage d’observation chez MEKNES FLEXIBLE à Meknès de juillet à septembre 2026.</p>
                         </div>
                     </div>
                 </div>
@@ -1136,9 +1140,9 @@
                     <div class="timeline-content">
                         <img src="https://static.wixstatic.com/media/5e65f4_739f6bc690884065a0e304527714eb62~mv2.jpg" alt="CPGE Logo" class="timeline-logo">
                         <div class="timeline-text">
-                            <div class="timeline-date">2021 - 2023</div>
+                            <div class="timeline-date">2023 - 2025</div>
                             <h3 data-key="education.study2.title">Preparatory Classes MP (Mathematics-Physics)</h3>
-                            <p data-key="education.study2.school">Omar Ibn Al Khattab School, Morocco</p>
+                            <p data-key="education.study2.school">Lycée Omar Ibn Al-Khatab, Meknès, Maroc</p>
                             <p data-key="education.study2.description">Two years of intensive preparation in mathematics and physics, providing strong analytical and problem-solving skills for engineering studies.</p>
                         </div>
                     </div>
@@ -1148,10 +1152,10 @@
                     <div class="timeline-content">
                         <img src="https://th.bing.com/th/id/OIP.KBJjuDSJsHknEZogumNtNAHaHa?w=108&h=108&c=1&bgcl=254c8e&r=0&o=7&dpr=1.3&pid=ImgRC&rm=3" alt="Baccalaureate Logo" class="timeline-logo">
                         <div class="timeline-text">
-                            <div class="timeline-date">2021</div>
+                            <div class="timeline-date">2023</div>
                             <h3 data-key="education.study3.title">Moroccan Baccalaureate</h3>
                             <p data-key="education.study3.option">Mathematical Sciences A - International Option</p>
-                            <p data-key="education.study3.description">Graduated with highest honors (Très Bien), demonstrating excellence in mathematics and scientific disciplines.</p>
+                            <p data-key="education.study3.description">Lycée Ali Ben Berri, Taza. Mention très bien.</p>
                         </div>
                     </div>
                 </div>
@@ -1160,17 +1164,18 @@
     </section>
 
     <!-- Civilian Engagement Section -->
+    <section id="mobility"><div class="container"><h2><span data-key="mob">Mobilité internationale</span></h2><article><h3><span data-key="journey">Maroc → France, depuis 2025</span></h3><p><span data-key="journeydesc">Après ma prépa à Meknès, j’ai poursuivi mes études à Toulouse. L’été 2026, je suis retourné au Maroc pour mon stage de première année en PME. Je parle arabe, français et anglais.</span></p></article></div></section>
     <section id="engagement" class="engagement">
         <div class="container">
-            <h2 data-key="engagement.title">Civilian Engagement</h2>
+            <h2 data-key="engagement.title">Engagement et vie sportive</h2>
             <div class="engagement-grid">
                 <!-- Engagement 1 -->
                 <div class="engagement-card">
-                    <div class="medal-count">4</div>
+
                     <img src="https://images.unsplash.com/photo-1575361204480-aadea25e6e68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Football Tournament" class="engagement-img">
                     <div class="engagement-info">
-                        <h3><i class="fas fa-futbol engagement-icon"></i> <span data-key="engagement.card1.title">Football Tournament Achievements</span></h3>
-                        <p data-key="engagement.card1.description">Earned 4 medals in football tournaments during middle school and high school, demonstrating teamwork, discipline, and competitive spirit.</p>
+                        <h3><i class="fas fa-futbol engagement-icon"></i> <span data-key="engagement.card1.title">Organisation de tournois</span></h3>
+                        <p data-key="engagement.card1.description">En prépa, de 2023 à 2025, j’ai organisé des tournois de football et de volley avec le club sportif.</p>
                         <div class="engagement-tags">
                             <span class="engagement-tag" data-key="engagement.tags.sports">Sports</span>
                             <span class="engagement-tag" data-key="engagement.tags.teamwork">Teamwork</span>
@@ -1214,13 +1219,13 @@
         <div class="container">
             <div class="career-content">
                 <div class="career-text">
-                    <h2 data-key="career.title">Career Project</h2>
-                    <p data-key="career.p1">My career vision is to become a skilled software engineer who bridges the gap between innovative technology and real-world applications. I'm passionate about creating solutions that have a meaningful impact on society.</p>
-                    <p data-key="career.p2">Through this video presentation, I share my professional aspirations, technical interests, and the journey that has shaped my career path in computer engineering.</p>
-                    <p data-key="career.p3">I believe in continuous learning and adaptation to emerging technologies, with a focus on software development, artificial intelligence, and digital systems architecture.</p>
+                    <h2 data-key="career.title">Projet professionnel (PPP)</h2>
+                    <p data-key="career.p1">Je vise le métier de Machine Learning Engineer. Je veux concevoir des modèles prédictifs et suivre leur fiabilité une fois en production.</p>
+                    <p data-key="career.p2">Je privilégie le parcours HPC & Big Data en 3A pour approfondir les statistiques et le calcul numérique. Je souhaite pratiquer le MLOps en alternance et dans mes projets personnels.</p>
+                    <p data-key="career.p3">Mon dossier pour le jury de janvier 2027</p><div class="dossier"><a href="PPP_Hamza_HAMMAN.pdf"><span data-key="ppt">Présentation du PPP (PDF)</span></a><a href="References_PPP.html"><span data-key="refs">Les 10 références commentées</span></a><a href="CV_Hamman_Hamza_FR.pdf">CV (FR)</a><a href="CV_Hamman_Hamza_EN.pdf">CV (EN)</a><a href="#mobility"><span data-key="mob">Mobilité internationale</span></a><a href="https://www.linkedin.com/in/hamman-hamza">LinkedIn</a></div>
                 </div>
                 <div class="career-video">
-                    <video controls class="project-video">
+                    <p><span data-key="archive">Présentation de 1A, octobre 2025</span></p><video preload="metadata" controls class="project-video">
                         <source src="WhatsApp Video 2025-10-31 at 23.44.54_23bcc823.mp4" type="video/mp4">
                         Your browser does not support the video tag.
                     </video>
@@ -1264,21 +1269,7 @@
                     </div>
                 </div>
                 <div class="contact-form">
-                    <form>
-                        <div class="form-group">
-                            <label for="name" data-key="contact.form.name">Name</label>
-                            <input type="text" id="name" class="form-control" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email" data-key="contact.form.email">Email</label>
-                            <input type="email" id="email" class="form-control" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="message" data-key="contact.form.message">Message</label>
-                            <textarea id="message" class="form-control" required></textarea>
-                        </div>
-                        <button type="submit" class="btn" data-key="contact.form.submit">Send Message</button>
-                    </form>
+                    <a class="btn" href="mailto:hammanhamza06@gmail.com"><span data-key="write">Écrire un e-mail</span></a>
                 </div>
             </div>
         </div>
@@ -1288,16 +1279,16 @@
     <footer>
         <div class="container">
             <div class="footer-content">
-                <div class="logo">HAMMAN <span>HAMZA</span></div>
+                <div class="logo">Hamza <span>HAMMAN</span></div>
                 <div class="social-links">
-                    <a href="https://www.linkedin.com/in/hamman-hamza" class="social-link"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="https://github.com/hamza10hn" class="social-link"><i class="fab fa-github"></i></a>
-                    <a href="https://instagram.com/hamza10hn" class="social-link"><i class="fab fa-instagram"></i></a>
-                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.linkedin.com/in/hamman-hamza" aria-label="LinkedIn" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Katamodassh" aria-label="GitHub" class="social-link"><i class="fab fa-github"></i></a>
+
+
                 </div>
             </div>
             <div class="copyright">
-                <p data-key="footer.copyright">&copy; 2023 Hamman Hamza. All rights reserved.</p>
+                <p data-key="footer.copyright">Hamza Hamman, Toulouse INP-ENSEEIHT</p>
             </div>
         </div>
     </footer>
@@ -1308,13 +1299,13 @@
         const navLinks = document.querySelector('.nav-links');
 
         menuToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
+            menuToggle.setAttribute('aria-expanded',navLinks.classList.toggle('active'));
         });
 
         // Fermer le menu en cliquant sur un lien
         document.querySelectorAll('.nav-links a').forEach(link => {
             link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
+                navLinks.classList.remove('active'); menuToggle.setAttribute('aria-expanded','false');
             });
         });
 
@@ -1331,26 +1322,73 @@
         // Système de traduction
         const translations = {
             en: {
-                // Navigation
-                "nav.presentation": "Presentation",
-                "nav.skills": "Skills",
-                "nav.courses": "Academic Courses",
+                "hero.title": "Aspiring Machine Learning Engineer",
+                "hero.subtitle": "I study HPC & Big Data at ENSEEIHT. I want to build reliable models and monitor them in production. I’m looking for a three- to four-month internship in Toulouse in summer 2027.",
+                "hero.skillsBtn": "My projects",
+                "presentation.p2": "I started by measuring Linux system resources and then built a distributed data pipeline. I now want to learn how to evaluate predictions under real operating conditions.",
+                "career.p2": "My first choice for my final year is HPC & Big Data to deepen my knowledge of statistics and numerical computing. I plan to learn MLOps through a work-study placement and personal projects.",
+                "pt": "Technical projects",
+                "phase1": "Completed",
+                "repo": "Source on GitHub",
+                "projectBody1": "I built and tested a command-line tool that reads /proc to track CPU, memory, disk, network and process activity.",
+                "phase2": "Completed",
+                "projectBody2": "I connected Kafka event ingestion to PySpark processing. A local API serves the results.",
+                "phase3": "Next project",
+                "projectBody3": "Predict arrival delays of at least 15 minutes before departure. I will compare two models on the same months and check feature availability.",
+                "phase4": "Planned",
+                "projectBody4": "I will estimate remaining useful life for simulated engines, validate on separate engines and check that the API returns the same prediction.",
+                "phase5": "Planned",
+                "projectBody5": "I will compare day-ahead forecasts with a seasonal baseline, then simulate performance degradation and a rollback to the previous model.",
+
+                "nav.presentation": "Profile",
+                "nav.career": "PPP",
+                "nav.courses": "Courses",
+                "nav.engagement": "Engagement",
                 "nav.education": "Education",
-                "nav.engagement": "Civilian Engagement",
-                "nav.career": "Career Project",
+
+                "hero.contactBtn": "Career plan (PPP)",
+                "presentation.p1": "After two years of intensive maths and physics studies in Meknes, I joined ENSEEIHT in 2025 on a Moroccan merit scholarship. I enjoy using statistics to understand why models make mistakes.",
+
+                "presentation.p3": "Since May 2025, I have tutored students in maths and science at Complétude. Finding the right example for a student helps me explain technical decisions.",
+                "education.study1.title": "Digital Sciences, HPC & Big Data",
+                "education.study1.description": "Engineering degree expected in 2028. Work shadowing at MEKNES FLEXIBLE in Meknes from July to September 2026.",
+                "education.study2.school": "Lycée Omar Ibn Al-Khatab, Meknes, Morocco",
+                "education.study3.description": "Lycée Ali Ben Berri, Taza. Highest honours.",
+                "engagement.title": "Civic engagement and sport",
+                "engagement.card1.title": "Organising tournaments",
+                "engagement.card1.description": "From 2023 to 2025, I organised football and volleyball tournaments with the sports club at my preparatory school.",
+                "career.title": "Career project (PPP)",
+                "career.p1": "I aim to become a machine learning engineer who builds predictive models and tracks their reliability in production.",
+
+                "career.p3": "My January 2027 review materials",
+                "footer.copyright": "Hamza Hamman, Toulouse INP-ENSEEIHT",
+                "archive": "First-year presentation, October 2025",
+                "ppt": "Career presentation (PDF)",
+                "refs": "10 annotated sources",
+                "mob": "International mobility",
+                "proj": "Projects",
+                "mobNav": "Mobility",
+
+
+                "journey": "Morocco → France, since 2025",
+                "journeydesc": "After preparatory classes in Meknes, I moved to Toulouse to study engineering. In summer 2026 I returned to Morocco for my first-year work placement at a small business. I speak Arabic, French and English.",
+                "study": "View courses",
+                "write": "Send an email",
+
+                // Navigation
+
+                "nav.skills": "Skills",
+
+
+
                 "nav.contact": "Contact",
                 
                 // Hero Section
-                "hero.title": "Future Computer Engineer",
-                "hero.subtitle": "Passionate about technology and innovation, I'm pursuing my studies in computer science to become a skilled software engineer.",
-                "hero.skillsBtn": "View My Skills",
-                "hero.contactBtn": "Contact Me",
+
                 
                 // Presentation Section
                 "presentation.title": "About Me",
-                "presentation.p1": "My name is Hamman Hamza, a computer engineering student at ENSEEIHT in Toulouse, specializing in digital systems and software development. I've always been deeply passionate about mathematics, physics, and computer science—fields that fuel both my curiosity and my drive for precision.",
-                "presentation.p2": "After completing a rigorous preparatory program in mathematics and earning an international baccalaureate with highest honors in mathematical sciences, I chose to pursue engineering to bridge theory and application. I'm fluent in multiple programming languages including Python, HTML, CSS, and JavaScript, and I work confidently in Linux environments using tools like Git and VPN.",
-                "presentation.p3": "Beyond academics, I'm committed to open-source collaboration and the integration of international students, believing that diversity and shared knowledge are key to innovation. My goal is to become a skilled software engineer who combines technical excellence with civic engagement and global perspective.",
+
                 "presentation.contactBtn": "Get In Touch",
                 
                 // Skills Section
@@ -1379,19 +1417,16 @@
                 // Education Section
                 "education.title": "Education",
                 "education.present": "Present",
-                "education.study1.title": "Computer Engineering",
-                "education.study1.description": "Department of Digital Sciences - Training to become a computer engineer with focus on software development, algorithms, and computer systems.",
+
                 "education.study2.title": "Preparatory Classes MP (Mathematics-Physics)",
-                "education.study2.school": "Omar Ibn Al Khattab School, Morocco",
+
                 "education.study2.description": "Two years of intensive preparation in mathematics and physics, providing strong analytical and problem-solving skills for engineering studies.",
                 "education.study3.title": "Moroccan Baccalaureate",
                 "education.study3.option": "Mathematical Sciences A - International Option",
-                "education.study3.description": "Graduated with highest honors (Très Bien), demonstrating excellence in mathematics and scientific disciplines.",
+
                 
                 // Civilian Engagement
-                "engagement.title": "Civilian Engagement",
-                "engagement.card1.title": "Football Tournament Achievements",
-                "engagement.card1.description": "Earned 4 medals in football tournaments during middle school and high school, demonstrating teamwork, discipline, and competitive spirit.",
+
                 "engagement.card2.title": "Multi-Sport Achievements",
                 "engagement.card2.description": "Won 3 medals across various sports disciplines including basketball, high jump, and track running, showcasing versatility and athletic dedication.",
                 "engagement.card3.title": "Outdoor Exploration & Integration",
@@ -1407,10 +1442,7 @@
                 "engagement.tags.nature": "Nature",
                 
                 // Career Project Section
-                "career.title": "Career Project",
-                "career.p1": "My career vision is to become a skilled software engineer who bridges the gap between innovative technology and real-world applications. I'm passionate about creating solutions that have a meaningful impact on society.",
-                "career.p2": "Through this video presentation, I share my professional aspirations, technical interests, and the journey that has shaped my career path in computer engineering.",
-                "career.p3": "I believe in continuous learning and adaptation to emerging technologies, with a focus on software development, artificial intelligence, and digital systems architecture.",
+
                 
                 // Contact Section
                 "contact.title": "Contact Me",
@@ -1423,41 +1455,88 @@
                 "contact.form.submit": "Send Message",
                 
                 // Footer
-                "footer.copyright": "© 2023 Hamman Hamza. All rights reserved."
+
             },
             fr: {
+                "hero.title": "Futur Machine Learning Engineer",
+                "hero.subtitle": "En M1 HPC & Big Data à l’ENSEEIHT, je veux apprendre à concevoir des modèles fiables et à les suivre en production. Je cherche un stage de 3 à 4 mois à Toulouse pour l’été 2027.",
+                "hero.skillsBtn": "Mes projets",
+                "presentation.p2": "J’ai commencé par mesurer les ressources d’un système Linux, puis j’ai construit un pipeline de données distribué. Je veux maintenant comprendre comment évaluer une prédiction dans les conditions réelles de son utilisation.",
+                "career.p2": "Je privilégie le parcours HPC & Big Data en 3A pour approfondir les statistiques et le calcul numérique. Je souhaite pratiquer le MLOps en alternance et dans mes projets personnels.",
+                "pt": "Projets techniques",
+                "phase1": "Réalisé",
+                "repo": "Code sur GitHub",
+                "projectBody1": "J’ai développé et testé un outil en ligne de commande qui lit /proc pour suivre le processeur, la mémoire, les disques, le réseau et les processus.",
+                "phase2": "Réalisé",
+                "projectBody2": "J’ai relié la collecte d’événements avec Kafka à leur traitement sous PySpark. Une API donne accès aux résultats en local.",
+                "phase3": "Prochain projet",
+                "projectBody3": "Avant le départ, prévoir un retard à l’arrivée d’au moins 15 minutes. Je comparerai deux modèles sur les mêmes mois et vérifierai que chaque variable est disponible à temps.",
+                "phase4": "Prévu",
+                "projectBody4": "J’estimerai la durée de vie restante de moteurs simulés. Je testerai le modèle sur des moteurs distincts et vérifierai que son API renvoie la même estimation.",
+                "phase5": "Prévu",
+                "projectBody5": "Je comparerai une prévision à 24 h à une référence saisonnière. Je simulerai ensuite une dégradation et un retour à la version précédente du modèle.",
+
+                "nav.presentation": "Profil",
+                "nav.career": "PPP",
+                "nav.courses": "Cours",
+                "nav.engagement": "Engagement",
+                "nav.education": "Parcours",
+
+                "hero.contactBtn": "Mon dossier PPP",
+                "presentation.p1": "Après deux années de prépa MP à Meknès, j’ai rejoint l’ENSEEIHT en 2025 avec une bourse marocaine de mérite et d’excellence. J’aime utiliser les statistiques pour comprendre les erreurs d’un modèle.",
+
+                "presentation.p3": "Depuis mai 2025, je donne des cours de mathématiques et de sciences chez Complétude. Trouver le bon exemple pour un élève m’aide à expliquer mes choix techniques.",
+                "education.study1.title": "Sciences du numérique, HPC & Big Data",
+                "education.study1.description": "Diplôme d’ingénieur prévu en 2028. Stage d’observation chez MEKNES FLEXIBLE à Meknès de juillet à septembre 2026.",
+                "education.study2.school": "Lycée Omar Ibn Al-Khatab, Meknès, Maroc",
+                "education.study3.description": "Lycée Ali Ben Berri, Taza. Mention très bien.",
+                "engagement.title": "Engagement et vie sportive",
+                "engagement.card1.title": "Organisation de tournois",
+                "engagement.card1.description": "En prépa, de 2023 à 2025, j’ai organisé des tournois de football et de volley avec le club sportif.",
+                "career.title": "Projet professionnel (PPP)",
+                "career.p1": "Je vise le métier de Machine Learning Engineer. Je veux concevoir des modèles prédictifs et suivre leur fiabilité une fois en production.",
+
+                "career.p3": "Mon dossier pour le jury de janvier 2027",
+                "footer.copyright": "Hamza Hamman, Toulouse INP-ENSEEIHT",
+                "archive": "Présentation de 1A, octobre 2025",
+                "ppt": "Présentation du PPP (PDF)",
+                "refs": "Les 10 références commentées",
+                "mob": "Mobilité internationale",
+                "proj": "Projets",
+                "mobNav": "Mobilité",
+
+
+                "journey": "Maroc → France, depuis 2025",
+                "journeydesc": "Après ma prépa à Meknès, j’ai poursuivi mes études à Toulouse. L’été 2026, je suis retourné au Maroc pour mon stage de première année en PME. Je parle arabe, français et anglais.",
+                "study": "Voir les cours",
+                "write": "Écrire un e-mail",
+
                 // Navigation
-                "nav.presentation": "Présentation",
+
                 "nav.skills": "Compétences",
-                "nav.courses": "Cours Académiques",
-                "nav.education": "Formation",
-                "nav.engagement": "Engagement Civique",
-                "nav.career": "Projet Professionnel",
+
+
+
                 "nav.contact": "Contact",
                 
                 // Hero Section
-                "hero.title": "Futur Ingénieur en Informatique",
-                "hero.subtitle": "Passionné par la technologie et l'innovation, je poursuis mes études en informatique pour devenir un ingénieur logiciel compétent.",
-                "hero.skillsBtn": "Voir Mes Compétences",
-                "hero.contactBtn": "Me Contacter",
+
                 
                 // Presentation Section
-                "presentation.title": "À Propos de Moi",
-                "presentation.p1": "Je m'appelle Hamman Hamza, étudiant en ingénierie informatique à l'ENSEEIHT de Toulouse, spécialisé en systèmes numériques et développement logiciel. J'ai toujours été profondément passionné par les mathématiques, la physique et l'informatique - des domaines qui alimentent à la fois ma curiosité et mon souci de la précision.",
-                "presentation.p2": "Après avoir terminé un programme préparatoire rigoureux en mathématiques et obtenu un baccalauréat international avec mention très bien en sciences mathématiques, j'ai choisi de poursuivre l'ingénierie pour faire le lien entre la théorie et l'application. Je maîtrise plusieurs langages de programmation dont Python, HTML, CSS et JavaScript, et je travaille en toute confiance dans des environnements Linux en utilisant des outils comme Git et les VPN.",
-                "presentation.p3": "Au-delà des études, je m'engage dans la collaboration open source et l'intégration des étudiants internationaux, croyant que la diversité et le partage des connaissances sont essentiels à l'innovation. Mon objectif est de devenir un ingénieur logiciel compétent qui allie excellence technique, engagement civique et perspective globale.",
-                "presentation.contactBtn": "Me Contacter",
+                "presentation.title": "À propos de moi",
+
+                "presentation.contactBtn": "Me contacter",
                 
                 // Skills Section
-                "skills.title": "Mes Compétences",
-                "skills.technical": "Compétences Techniques",
+                "skills.title": "Mes compétences",
+                "skills.technical": "Compétences techniques",
                 "skills.languages": "Langues",
                 "skills.arabic": "Arabe",
                 "skills.french": "Français",
                 "skills.english": "Anglais",
                 
                 // Academic Courses
-                "courses.title": "Cours Académiques",
+                "courses.title": "Enseignements",
                 "courses.programming": "Programmation Impérative",
                 "courses.programming.desc": "Fondamentaux de la programmation impérative et conception d'algorithmes",
                 "courses.modeling": "Modélisation et Architecture de l'Ordinateur",
@@ -1474,23 +1553,20 @@
                 // Education Section
                 "education.title": "Formation",
                 "education.present": "Présent",
-                "education.study1.title": "Génie Informatique",
-                "education.study1.description": "Département des Sciences du Numérique - Formation pour devenir ingénieur informaticien avec spécialisation en développement logiciel, algorithmes et systèmes informatiques.",
+
                 "education.study2.title": "Classes Préparatoires MP (Mathématiques-Physique)",
-                "education.study2.school": "École Omar Ibn Al Khattab, Maroc",
+
                 "education.study2.description": "Deux années de préparation intensive en mathématiques et physique, fournissant de solides compétences analytiques et de résolution de problèmes pour les études d'ingénieur.",
                 "education.study3.title": "Baccalauréat Marocain",
                 "education.study3.option": "Sciences Mathématiques A - Option Internationale",
-                "education.study3.description": "Diplômé avec mention Très Bien, démontrant l'excellence en mathématiques et disciplines scientifiques.",
+
                 
                 // Civilian Engagement
-                "engagement.title": "Engagement Civique",
-                "engagement.card1.title": "Réussites en Tournois de Football",
-                "engagement.card1.description": "Obtenu 4 médailles dans des tournois de football durant le collège et le lycée, démontrant esprit d'équipe, discipline et compétitivité.",
-                "engagement.card2.title": "Réussites Multi-sports",
-                "engagement.card2.description": "Remporté 3 médailles dans diverses disciplines sportives dont le basketball, le saut en hauteur et la course à pied, montrant polyvalence et dévouement athlétique.",
-                "engagement.card3.title": "Exploration Extérieure & Intégration",
-                "engagement.card3.description": "Participation active aux activités de plein air incluant explorations de grottes et randonnées en montagne, favorisant l'intégration d'équipe et l'appréciation de la nature.",
+
+                "engagement.card2.title": "Pratique multisport",
+                "engagement.card2.description": "J’ai remporté trois médailles en basket-ball, saut en hauteur et course à pied.",
+                "engagement.card3.title": "Randonnée et spéléologie",
+                "engagement.card3.description": "Les sorties en montagne et la spéléologie m’ont permis de rencontrer d’autres étudiants et de travailler en équipe.",
                 "engagement.tags.sports": "Sports",
                 "engagement.tags.teamwork": "Travail d'équipe",
                 "engagement.tags.competition": "Compétition",
@@ -1502,13 +1578,10 @@
                 "engagement.tags.nature": "Nature",
                 
                 // Career Project Section
-                "career.title": "Projet Professionnel",
-                "career.p1": "Ma vision de carrière est de devenir un ingénieur logiciel compétent qui fait le pont entre les technologies innovantes et les applications réelles. Je suis passionné par la création de solutions qui ont un impact significatif sur la société.",
-                "career.p2": "À travers cette présentation vidéo, je partage mes aspirations professionnelles, mes intérêts techniques et le parcours qui a façonné mon cheminement de carrière en ingénierie informatique.",
-                "career.p3": "Je crois en l'apprentissage continu et à l'adaptation aux technologies émergentes, avec un accent sur le développement logiciel, l'intelligence artificielle et l'architecture des systèmes numériques.",
+
                 
                 // Contact Section
-                "contact.title": "Me Contacter",
+                "contact.title": "Me contacter",
                 "contact.email": "Email",
                 "contact.phone": "Téléphone",
                 "contact.location": "Localisation",
@@ -1518,7 +1591,7 @@
                 "contact.form.submit": "Envoyer le Message",
                 
                 // Footer
-                "footer.copyright": "© 2023 Hamman Hamza. Tous droits réservés."
+
             }
         };
 
@@ -1527,6 +1600,8 @@
 
         function updateContent(lang) {
             currentLang = lang;
+            document.documentElement.lang = lang;
+            try {localStorage.setItem('portfolioLang',lang)} catch {}
             const elements = document.querySelectorAll('[data-key]');
             
             elements.forEach(element => {
@@ -1565,7 +1640,12 @@
         });
 
         // Initialiser avec l'anglais
-        updateContent('en');
+        let startLang='fr';
+        try {if(localStorage.getItem('portfolioLang')==='en') startLang='en'} catch {}
+        updateContent(startLang);
+        const selector=document.querySelector('.language-selector');
+        selector.querySelector('button').onclick=()=>selector.classList.toggle('open');
+        document.addEventListener('click',e=>{if(!e.target.closest('.language-button'))selector.classList.remove('open')});
     </script>
 </body>
 </html>
